@@ -1,7 +1,4 @@
 # New-Horizon-Windows
-New Horizon Windows Business 
-
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
